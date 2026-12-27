@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:21:33.212Z",
+  "updatedAt": "2026-12-27T15:27:32.692Z",
   "matches": [
     {
       "id": 537327,
@@ -3559,7 +3559,7 @@
           "team": {
             "name": "Curaçao",
             "shortName": "Curaçao",
-            "tla": "CUW",
+            "tla": "CUR",
             "flag": "https://crests.football-data.org/curacao.svg"
           },
           "playedGames": 3,
